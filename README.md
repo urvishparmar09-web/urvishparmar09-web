@@ -1,16 +1,34 @@
-## Hi there 👋
 
-<!--
-**urvishparmar09-web/urvishparmar09-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi 👋, I'm Urvish Parmar
 
-Here are some ideas to get you started:
+🎓 BCA Student  
+💻 Beginner Programmer  
+🚀 Learning Software Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+- I am a BCA student.
+- I am learning programming and web development.
+- I enjoy building websites and applications.
+- I am exploring different IT career options.
+
+## Skills I'm Learning
+- HTML
+- CSS
+- JavaScript
+- Python
+
+## Current Goals
+- Improve my coding skills.
+- Build real-world projects.
+- Learn Software Development.
+- Explore AI/ML and Cyber Security.
+
+## My Project
+🌐 [My Personal Website](https://urvishparmar09-web.github.io/my-personal-website/)
+
+## GitHub
+You can explore my projects on GitHub!
+
+**Thank you for visiting my profile! 😊**
+
+
